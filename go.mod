@@ -6,7 +6,7 @@ require (
 	filippo.io/age v1.3.2
 	github.com/adrg/frontmatter v0.2.0
 	github.com/caarlos0/go-version v0.2.2
-	github.com/charmbracelet/lipgloss v1.1.1-0.20250404203927-76690c660834
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/lmittmann/tint v1.2.1
 	github.com/modelcontextprotocol/go-sdk v1.9.0
